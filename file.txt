@@ -1,0 +1,11 @@
+Cloud Computing: Microsoft Azure, AWS
+Infrastructure as Code: Terraform, ARM, Bicep
+Version Control: Git, GitHub, Bitbucket
+CI/CD: Azure DevOps, YAML Pipelines, GitHub Actions, Jenkins
+Containers: Docker, Kubernetes, AKS
+Configuration Management: Ansible
+Scripting: Linux, Bash, Python
+DevSecOps: tfsec, TFLint, SonarQube, SAST, DAST
+Monitoring: Azure Monitor, Prometheus, Grafana
+Networking & Security: VNet, NSG, Load Balancer, IAM, RBAC
+Azure Landing Zone: Architecture, governance, networking, security and automation
